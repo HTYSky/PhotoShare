@@ -1,0 +1,70 @@
+INFO:     Will watch for changes in these directories: ['/root/code/PhotoShare/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [299908] using WatchFiles
+INFO:     Started server process [299923]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:55904 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55926 - "GET /api/groups HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55930 - "GET /api/groups HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48724 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48712 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48736 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48730 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/deps.py', 'app/routers/__init__.py', 'app/routers/download.py', 'app/media_kinds.py', 'app/preview_jobs.py', 'app/routers/assets.py', 'app/config.py', 'app/routers/upload.py', 'app/grouping.py', 'app/models.py', 'app/routers/groups.py', 'app/video_service.py', 'app/main.py', 'app/serialize.py', 'app/sqlite_migrate.py', 'app/db.py', 'app/routers/comments.py', 'app/schemas.py', 'app/preview_service.py', 'app/routers/auth.py', 'app/qiniu_client.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [299923]
+INFO:     Started server process [317414]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:37446 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37460 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37476 - "GET /api/groups HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37490 - "GET /api/groups HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37498 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37496 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37500 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37516 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43408 - "GET /api/assets/9ff3f75d-1293-4d5e-aafd-8b13a914b0e4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43394 - "GET /api/assets/e6b7c688-bbe3-4617-a987-52e053fd2d11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43412 - "GET /api/groups/66a3620b-f15c-446d-9fd6-549602ce5025/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43416 - "GET /api/assets/9ff3f75d-1293-4d5e-aafd-8b13a914b0e4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43426 - "GET /api/groups/66a3620b-f15c-446d-9fd6-549602ce5025/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43434 - "GET /api/assets/e6b7c688-bbe3-4617-a987-52e053fd2d11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43448 - "GET /api/assets/c4decb94-b937-418c-86d3-c6ac4918aab3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43446 - "GET /api/assets/3b036fe8-ab2c-4050-b4d9-536ece69bc8c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43456 - "GET /api/groups/234c7118-275e-43aa-b3b5-fd5b4a151b0b/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43472 - "GET /api/assets/3b036fe8-ab2c-4050-b4d9-536ece69bc8c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43494 - "GET /api/groups/234c7118-275e-43aa-b3b5-fd5b4a151b0b/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43488 - "GET /api/assets/c4decb94-b937-418c-86d3-c6ac4918aab3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43498 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43504 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43510 - "GET /api/assets/4b81c8cf-3a8c-423c-8cb9-ab1cd0aaa785 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43516 - "GET /api/groups/b7bd625a-b70e-4b6a-b25b-cdecafc771bb/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43530 - "GET /api/assets/3b036fe8-ab2c-4050-b4d9-536ece69bc8c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43554 - "GET /api/groups/234c7118-275e-43aa-b3b5-fd5b4a151b0b/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43540 - "GET /api/assets/c4decb94-b937-418c-86d3-c6ac4918aab3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43580 - "GET /api/groups/234c7118-275e-43aa-b3b5-fd5b4a151b0b/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43572 - "GET /api/assets/c4decb94-b937-418c-86d3-c6ac4918aab3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43564 - "GET /api/assets/3b036fe8-ab2c-4050-b4d9-536ece69bc8c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43604 - "GET /api/assets/9ff3f75d-1293-4d5e-aafd-8b13a914b0e4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43594 - "GET /api/assets/e6b7c688-bbe3-4617-a987-52e053fd2d11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43610 - "GET /api/groups/66a3620b-f15c-446d-9fd6-549602ce5025/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43624 - "GET /api/assets/9ff3f75d-1293-4d5e-aafd-8b13a914b0e4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43630 - "GET /api/assets/e6b7c688-bbe3-4617-a987-52e053fd2d11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43632 - "GET /api/groups/66a3620b-f15c-446d-9fd6-549602ce5025/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43638 - "GET /api/assets/a6b4cc04-020a-4a7d-aa70-ac403b9c9ffd HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43652 - "GET /api/groups/ac259466-fc9d-4bb1-9ae4-d2cdcdf2f09f/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43642 - "GET /api/assets/067f86c3-5f5c-49f4-9a8b-cf08d4e9c2f2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43660 - "GET /api/assets/a6b4cc04-020a-4a7d-aa70-ac403b9c9ffd HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43662 - "GET /api/assets/067f86c3-5f5c-49f4-9a8b-cf08d4e9c2f2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43674 - "GET /api/groups/ac259466-fc9d-4bb1-9ae4-d2cdcdf2f09f/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43688 - "GET /api/assets/76e05299-176f-4671-a788-295ce62d64fb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43676 - "GET /api/assets/b66f21e7-7797-4834-af82-0935761f5aa6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43692 - "GET /api/groups/b678fd14-3669-46d1-855f-0731db284129/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43718 - "GET /api/groups/b678fd14-3669-46d1-855f-0731db284129/comments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43696 - "GET /api/assets/76e05299-176f-4671-a788-295ce62d64fb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43704 - "GET /api/assets/b66f21e7-7797-4834-af82-0935761f5aa6 HTTP/1.1" 200 OK
